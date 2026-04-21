@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-[#08080a] text-white m-0 p-0 overflow-hidden;
+  }
+}
+
+@layer components {
+  .neon-border {
+    @apply border border-[#00f3ff];
+    box-shadow: 0 0 10px rgba(0, 243, 255, 0.4);
+  }
+
+  .neon-pink {
+    @apply text-[#ff00ff];
+    text-shadow: 0 0 8px rgba(255, 0, 255, 0.6);
+  }
+
+  .neon-cyan {
+    @apply text-[#00f3ff];
+    text-shadow: 0 0 8px rgba(0, 243, 255, 0.6);
+  }
+
+  .neon-lime {
+    @apply bg-[#39ff14];
+    box-shadow: 0 0 12px #39ff14;
+  }
+
+  .grid-pattern {
+    background-image: linear-gradient(rgba(0, 243, 255, 0.1) 1px, transparent 1px), 
+                      linear-gradient(90deg, rgba(0, 243, 255, 0.1) 1px, transparent 1px);
+    background-size: 25px 25px;
+  }
+
+  .glass {
+    @apply bg-white/3 border border-white/10;
+  }
+}
